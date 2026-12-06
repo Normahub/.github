@@ -1,17 +1,31 @@
-name: Предложение улучшения (Feature Request)
-description: Идея новой функции или доработки в CLI, MCP, SDK или Action
+name: Запрос улучшения (Feature Request)
+description: Идея новой функции или доработки в инструментах NormaHub
 title: "[FEAT]: "
 labels: ["enhancement"]
 body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Проект / Компонент
+      options:
+        - install_scripts
+        - normahub-vscode-extension
+        - mcp-server-normahub
+        - mcpsheriff
+        - 1c-bsl-ai-copilot
+        - code-review-action
+        - awesome-mcp-servers
+    validations:
+      required: true
   - type: textarea
     id: problem
     attributes:
-      label: Какую проблему решает предложение?
+      label: Какую инженерную задачу решает предложение?
     validations:
       required: true
   - type: textarea
     id: solution
     attributes:
-      label: Предлагаемое решение
+      label: Предлагаемое решение и критерий готовности
     validations:
       required: true

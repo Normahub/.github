@@ -1,22 +1,22 @@
 name: Запрос новой модели (Model Request)
-description: Предложить добавление новой LLM или мультимодальной модели в каталог NormaHub
+description: Предложить добавление новой LLM или мультимодальной модели в NormaHub API
 title: "[MODEL]: "
 labels: ["model-request", "enhancement"]
 body:
   - type: markdown
     attributes:
-      value: Мы регулярно расширяем каталог моделей NormaHub. Напишите, какую модель вы хотите видеть.
+      value: Напишите, какую модель вы хотите видеть в едином каталоге `api.normahub.cc`.
   - type: input
     id: model_name
     attributes:
-      label: Название модели
-      placeholder: например, DeepSeek-V3, Qwen-2.5-Coder-72B, Flux.1 Pro
+      label: Название модели и провайдер
+      placeholder: например, deepseek-v4.1-flash-1017, qwen3.8-flash или новая модель
     validations:
       required: true
   - type: textarea
     id: use_case
     attributes:
-      label: Сценарий использования
-      description: Для каких задач вам нужна эта модель?
+      label: Сценарий использования и нужные протоколы
+      description: Для каких задач нужна модель (`chat/completions`, `responses`, `messages`, `tools`)?
     validations:
       required: true

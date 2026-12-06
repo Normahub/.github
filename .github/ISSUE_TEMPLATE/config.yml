@@ -1,11 +1,14 @@
 blank_issues_enabled: false
 contact_links:
   - name: Личный кабинет NormaHub
-    url: https://normahub.cc
-    about: Управление балансом, пополнение картами РФ/СБП и выпуск API-ключей
+    url: https://normahub.cc/dashboard
+    about: Выпуск API-ключей, баланс в ₽ и пополнение картами РФ / СБП
   - name: Документация API
-    url: https://api.normahub.cc/docs
-    about: Спецификация REST API и примеры вызовов
+    url: https://normahub.cc/docs
+    about: Спецификация эндпоинтов и примеры подключения OpenAI / Anthropic / Responses
   - name: Каталог моделей
     url: https://normahub.cc/models
-    about: Актуальный список моделей, тарифов и возможностей
+    about: Актуальный список 30+ моделей и тарифов
+  - name: Политика безопасности
+    url: https://github.com/normahubcc/.github/blob/main/SECURITY.md
+    about: Инструкция по конфиденциальному раскрытию уязвимостей (не в Issues)

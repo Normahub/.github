@@ -1,33 +1,47 @@
 name: Bug Report
-description: Сообщить об ошибке или сбое в работе инструмента
+description: Сообщить об ошибке или сбое в работе инструмента NormaHub
 title: "[BUG]: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: Спасибо, что сообщаете о проблеме! Пожалуйста, укажите детали ниже.
+      value: Спасибо, что сообщаете о проблеме. Проверьте, что в логах нет вашего API-ключа (`NORMAHUB_API_KEY`).
+  - type: dropdown
+    id: component
+    attributes:
+      label: Проект / Компонент
+      options:
+        - install_scripts
+        - normahub-vscode-extension
+        - mcp-server-normahub
+        - mcpsheriff
+        - 1c-bsl-ai-copilot
+        - code-review-action
+        - awesome-mcp-servers
+    validations:
+      required: true
   - type: input
     id: version
     attributes:
-      label: Версия компонента
-      description: Укажите версию (например, @normahub/mcp-server@0.2.4 или normahub-cli v1.0.0)
+      label: Версия и окружение
+      description: Например, @normahub/mcp-server@1.0.0, mcpsheriff 1.0.0, VS Code 1.98 / Linux
     validations:
       required: true
   - type: textarea
     id: description
     attributes:
       label: Описание проблемы
-      description: Что пошло не так?
+      description: Что пошло не так и какое поведение ожидалось?
     validations:
       required: true
   - type: textarea
     id: reproduction
     attributes:
       label: Шаги для воспроизведения
-      description: Как воспроизвести ошибку?
+      description: Как стабильно воспроизвести ошибку?
   - type: textarea
     id: logs
     attributes:
-      label: Логи / Трассировка
-      description: Вставьте вывод терминала или текст ошибки
+      label: Вывод терминала / логи (без секретов)
+      description: Вставьте вывод команды или трассировку (удалите ключи и токены)
       render: shell
