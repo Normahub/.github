@@ -1,5 +1,5 @@
 name: Bug Report
-description: Сообщить об ошибке или сбое в работе инструмента NormaHub
+description: Сообщить об ошибке или сбое в работе инструмента Norma
 title: "[BUG]: "
 labels: ["bug"]
 body:

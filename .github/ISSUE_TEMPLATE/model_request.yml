@@ -1,5 +1,5 @@
 name: Запрос новой модели (Model Request)
-description: Предложить добавление новой LLM или мультимодальной модели в NormaHub API
+description: Предложить добавление новой LLM или мультимодальной модели в Norma API
 title: "[MODEL]: "
 labels: ["model-request", "enhancement"]
 body:

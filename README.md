@@ -2,18 +2,18 @@
   <a href="https://github.com/normahubcc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/github-header-dark.png" />
-      <img src="./docs/assets/github-header-light.png" alt="NormaHub / .github — Стандарты сообщества" width="100%" />
+      <img src="./docs/assets/github-header-light.png" alt="Norma / .github — Стандарты сообщества" width="100%" />
     </picture>
   </a>
 </div>
 
 <p align="center">
   <a href="https://github.com/normahubcc"><img src="https://img.shields.io/badge/Профиль-github.com%2Fnormahubcc-7B48E8?style=flat-square" alt="Профиль" /></a>
-  <a href="https://normahub.cc"><img src="https://img.shields.io/badge/Сайт-normahub.cc-18181B?style=flat-square" alt="NormaHub" /></a>
+  <a href="https://normahub.cc"><img src="https://img.shields.io/badge/Сайт-normahub.cc-18181B?style=flat-square" alt="Norma" /></a>
   <a href="./SECURITY.md"><img src="https://img.shields.io/badge/Security-Policy-27272A?style=flat-square" alt="Security Policy" /></a>
 </p>
 
-Служебный репозиторий стандартов сообщества и общих шаблонов для публичных проектов экосистемы **NormaHub**.
+Служебный репозиторий стандартов сообщества и общих шаблонов для публичных проектов экосистемы **Norma**.
 
 ## Содержимое репозитория
 
