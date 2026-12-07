@@ -10,5 +10,5 @@ contact_links:
     url: https://normahub.cc/models
     about: Supported model identifiers and per-token pricing
   - name: Security Policy
-    url: https://github.com/normahubcc/.github/blob/main/SECURITY.md
+    url: https://github.com/normahub/.github/blob/main/SECURITY.md
     about: Private vulnerability reporting instructions (do not open public issues)

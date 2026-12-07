@@ -6,12 +6,12 @@ Security patches ship for all active public Norma repositories:
 
 | Repository | Supported Branch / Track |
 | --- | --- |
-| [`mcpsheriff`](https://github.com/normahubcc/mcpsheriff) | `v2.x` (`main`) |
-| [`1c-bsl-ai-copilot`](https://github.com/normahubcc/1c-bsl-ai-copilot) | `v2.x` (`main`) |
-| [`mcp-server-normahub`](https://github.com/normahubcc/mcp-server-normahub) | `v1.x` (`main`) |
-| [`normahub-vscode-extension`](https://github.com/normahubcc/normahub-vscode-extension) | `v2.x` (`main`) |
-| [`install_scripts`](https://github.com/normahubcc/install_scripts) | `v1.x` (`master`) |
-| [`code-review-action`](https://github.com/normahubcc/code-review-action) | `v1` (`main`) |
+| [`mcpsheriff`](https://github.com/normahub/mcpsheriff) | `v2.x` (`main`) |
+| [`1c-bsl-ai-copilot`](https://github.com/normahub/1c-bsl-ai-copilot) | `v2.x` (`main`) |
+| [`mcp-server-normahub`](https://github.com/normahub/mcp-server-normahub) | `v1.x` (`main`) |
+| [`normahub-vscode-extension`](https://github.com/normahub/normahub-vscode-extension) | `v2.x` (`main`) |
+| [`install_scripts`](https://github.com/normahub/install_scripts) | `v1.x` (`master`) |
+| [`code-review-action`](https://github.com/normahub/code-review-action) | `v1` (`main`) |
 
 ## Reporting a Vulnerability
 

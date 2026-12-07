@@ -6,13 +6,13 @@ Report bugs and feature requests in the target repository issue tracker, or cont
 
 | Repository | Issues |
 | --- | --- |
-| `mcpsheriff` | [normahubcc/mcpsheriff/issues](https://github.com/normahubcc/mcpsheriff/issues) |
-| `1c-bsl-ai-copilot` | [normahubcc/1c-bsl-ai-copilot/issues](https://github.com/normahubcc/1c-bsl-ai-copilot/issues) |
-| `mcp-server-normahub` | [normahubcc/mcp-server-normahub/issues](https://github.com/normahubcc/mcp-server-normahub/issues) |
-| `normahub-vscode-extension` | [normahubcc/normahub-vscode-extension/issues](https://github.com/normahubcc/normahub-vscode-extension/issues) |
-| `install_scripts` | [normahubcc/install_scripts/issues](https://github.com/normahubcc/install_scripts/issues) |
-| `code-review-action` | [normahubcc/code-review-action/issues](https://github.com/normahubcc/code-review-action/issues) |
-| `homebrew-tap` | [normahubcc/homebrew-tap/issues](https://github.com/normahubcc/homebrew-tap/issues) |
+| `mcpsheriff` | [normahubcc/mcpsheriff/issues](https://github.com/normahub/mcpsheriff/issues) |
+| `1c-bsl-ai-copilot` | [normahubcc/1c-bsl-ai-copilot/issues](https://github.com/normahub/1c-bsl-ai-copilot/issues) |
+| `mcp-server-normahub` | [normahubcc/mcp-server-normahub/issues](https://github.com/normahub/mcp-server-normahub/issues) |
+| `normahub-vscode-extension` | [normahubcc/normahub-vscode-extension/issues](https://github.com/normahub/normahub-vscode-extension/issues) |
+| `install_scripts` | [normahubcc/install_scripts/issues](https://github.com/normahub/install_scripts/issues) |
+| `code-review-action` | [normahubcc/code-review-action/issues](https://github.com/normahub/code-review-action/issues) |
+| `homebrew-tap` | [normahubcc/homebrew-tap/issues](https://github.com/normahub/homebrew-tap/issues) |
 
 ## API, Billing, and Security Contacts
 

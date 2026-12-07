@@ -1,7 +1,7 @@
-<p align="right"><strong>English</strong> · <a href="https://github.com/normahubcc/normahubcc/blob/main/README.ru.md">Русский</a></p>
+<p align="right"><strong>English</strong> · <a href="./README.ru.md">Русский</a></p>
 
 <div align="center">
-  <a href="https://github.com/normahubcc/mcpsheriff">
+  <a href="https://github.com/normahub/mcpsheriff">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/hero-en-dark.png" />
       <img src="../docs/assets/hero-en-light.png" alt="Norma Open Source: AI Agent Security and MCP Tooling" width="100%" />
@@ -11,17 +11,21 @@
 
 <p align="center">
   <a href="https://pypi.org/project/mcpsheriff/"><img src="https://img.shields.io/pypi/v/mcpsheriff?style=flat-square&logo=pypi&logoColor=white&color=3B82F6" alt="mcpsheriff on PyPI" /></a>
-  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.normahubcc/mcpsheriff"><img src="https://img.shields.io/badge/MCP_Registry-io.github.normahubcc%2Fmcpsheriff-10B981?style=flat-square" alt="MCP Registry" /></a>
-  <a href="https://normahubcc.github.io/mcpsheriff/"><img src="https://img.shields.io/badge/Live_Audit_Hub-117_Servers-0F172A?style=flat-square" alt="Live 117-Server Audit Hub" /></a>
-  <a href="../SECURITY.md"><img src="https://img.shields.io/badge/License-MIT-64748B?style=flat-square" alt="MIT Open Source" /></a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.normahubcc/mcpsheriff"><img src="https://img.shields.io/badge/MCP_Registry-mcpsheriff-10B981?style=flat-square" alt="Official MCP Registry" /></a>
+  <a href="https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor"><img src="https://img.shields.io/badge/GitHub%20Marketplace-mcpsheriff%20v2-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="mcpsheriff on GitHub Marketplace" /></a>
+  <a href="https://normahub.github.io/mcpsheriff/"><img src="https://img.shields.io/badge/Live_Audit_Hub-117_Servers-0F172A?style=flat-square" alt="Live 117-Server Audit Hub" /></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=normahub.1c-copilot"><img src="https://vsmarketplacebadges.dev/version-short/normahub.1c-copilot.svg" alt="1C Copilot VS Marketplace" /></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=flat-square" alt="MIT License" /></a>
 </p>
+
+Norma builds deterministic security scanners, Model Context Protocol servers, domain-specific static analyzers, and IDE setup utilities under the MIT license. We prioritize offline checks, explicit threat models, client-side data masking, and zero telemetry across every tool.
 
 ## Flagship Open-Source Tools
 
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/normahubcc/mcpsheriff">
+      <a href="https://github.com/normahub/mcpsheriff">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/card-sheriff-en-dark.png" />
           <img src="../docs/assets/card-sheriff-en-light.png" alt="mcpsheriff: Zero-LLM security auditor for MCP servers, IDE configs, skills, hooks, and OAuth 2.1" width="100%" />
@@ -29,25 +33,25 @@
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/normahubcc/mcp-server-normahub">
+      <a href="https://github.com/normahub/1c-bsl-ai-copilot">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/card-mcp-en-dark.png" />
-          <img src="../docs/assets/card-mcp-en-light.png" alt="mcp-server-normahub: MCP 2025-11 Server" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/card-1c-en-dark.png" />
+          <img src="../docs/assets/card-1c-en-light.png" alt="1c-bsl-ai-copilot: 18 offline MCP tools and IDE assistant for 1C:Enterprise 8, BSL, EDT, and CFE" width="100%" />
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/normahubcc/normahub-vscode-extension">
+      <a href="https://github.com/normahub/mcp-server-normahub">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/card-vscode-en-dark.png" />
-          <img src="../docs/assets/card-vscode-en-light.png" alt="normahub-vscode-extension: Native VS Code and Cursor Language Model Provider (BYOK)" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/card-mcp-en-dark.png" />
+          <img src="../docs/assets/card-mcp-en-light.png" alt="mcp-server-normahub: Official MCP 2025-11 Server" width="100%" />
         </picture>
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/normahubcc/install_scripts">
+      <a href="https://github.com/normahub/install_scripts">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/card-install-en-dark.png" />
           <img src="../docs/assets/card-install-en-light.png" alt="install_scripts: Zero-dependency installers and 0600 permission doctor for 7 AI CLIs" width="100%" />
@@ -59,32 +63,31 @@
 
 ## Quick Start: Offline MCP and Skills Audit (`mcpsheriff`)
 
-Audit local IDE MCP configs (`.mcp.json`, `claude_desktop_config.json`, `.cursor/mcp.json`), AI skills (`SKILL.md`, `.cursor/rules`), and lifecycle hooks (`.claude/settings.json`) in one offline command (`0` LLM calls, `0` code executed):
+You can inspect local IDE MCP configs (`.mcp.json`, `claude_desktop_config.json`, `.cursor/mcp.json`), AI skills (`SKILL.md`, `.cursor/rules`), and lifecycle hooks (`.claude/settings.json`) locally with zero LLM calls and no code execution:
 
 ```bash
 uvx mcpsheriff scan --compliance owasp-mcp
 ```
 
-- [Interactive 117-Server Conformance Hub and PDF Whitepaper](https://normahubcc.github.io/mcpsheriff/)
-- Verified packages: `uvx mcpsheriff`, `brew install normahubcc/tap/mcpsheriff`, `ghcr.io/normahubcc/mcpsheriff:2.0.3`, and MCP Registry (`io.github.normahubcc/mcpsheriff`).
+All official distribution artifacts publish with cryptographic checksums or provenance across [PyPI](https://pypi.org/project/mcpsheriff/), `brew install normahub/tap/mcpsheriff`, `ghcr.io/normahub/mcpsheriff:2.0.5`, [GitHub Marketplace](https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor), and the [Interactive 117-Server Conformance Hub](https://normahub.github.io/mcpsheriff/).
 
 ## Public Repositories
 
 | Repository | Purpose | Status |
 | :--- | :--- | :--- |
-| [**`mcpsheriff`**](https://github.com/normahubcc/mcpsheriff) | Zero-LLM offline security auditor for MCP servers, AI skills, IDE configs, hooks, and OAuth 2.1 RFC 9728 (`40` rules) | Production (`v2.0.3`) |
-| [**`1c-bsl-ai-copilot`**](https://github.com/normahubcc/1c-bsl-ai-copilot) | Deterministic ITS/SKD/CFE auditor, 18 local stdio MCP tools, and AI copilot for 1C:Enterprise 8 (`BSL`) | Production (`v2.0.0`) |
-| [**`mcp-server-normahub`**](https://github.com/normahubcc/mcp-server-normahub) | MCP (`2025-11`) server over stdio and Streamable HTTP (`100/100 A+` in `mcpsheriff` CI) | Active (`npm` / `GHCR`) |
-| [**`normahub-vscode-extension`**](https://github.com/normahubcc/normahub-vscode-extension) | Native VS Code & Cursor Language Model Provider (BYOK) using OS `SecretStorage` | Active |
-| [**`install_scripts`**](https://github.com/normahubcc/install_scripts) | POSIX `sh` & PowerShell installers plus read-only doctor (`0600` checks) for 7 AI coding CLIs | Active |
-| [**`code-review-action`**](https://github.com/normahubcc/code-review-action) | Automated PR code review GitHub Action (`uses: normahubcc/code-review-action@v1`) | Marketplace v1 |
-| [**`homebrew-tap`**](https://github.com/normahubcc/homebrew-tap) | Homebrew formulae backed by `SHA256SUMS` & SLSA release assets | Active |
+| [`mcpsheriff`](https://github.com/normahub/mcpsheriff) | Zero-LLM offline security auditor for MCP servers, AI skills, IDE configs, hooks, and OAuth 2.1 RFC 9728 (40 rules) | Active (`v2.0.5`, [Marketplace](https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor)) |
+| [`1c-bsl-ai-copilot`](https://github.com/normahub/1c-bsl-ai-copilot) | 1C:Enterprise 8 (`BSL`, `EDT`, OneScript) AI Copilot and 18 offline MCP tools (`ITS`, `SKD`, `CFE`, `YAxUnit`, `TechLog`, `DLP`) | Active (`v2.0.0`, [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=normahub.1c-copilot)) |
+| [`mcp-server-normahub`](https://github.com/normahub/mcp-server-normahub) | MCP (`2025-11`) server over stdio and Streamable HTTP (`@normahub/mcp-server`) | Active (`v1.0.0`, `npm` / `GHCR`) |
+| [`install_scripts`](https://github.com/normahub/install_scripts) | POSIX `sh` and PowerShell installers plus read-only `0600` diagnostics for 7 AI coding CLIs | Active (`v1.0.0`) |
+| [`code-review-action`](https://github.com/normahub/code-review-action) | Automated pull request code review GitHub Action (`uses: normahub/code-review-action@v1`) | Active (`v1.0.1`, [Marketplace](https://github.com/marketplace/actions/normahub-ai-code-review)) |
+| [`normahub-vscode-extension`](https://github.com/normahub/normahub-vscode-extension) | Native VS Code and Cursor Language Model Provider (`BYOK`) using OS `SecretStorage` | Active (`v2.0.0`, [Open VSX](https://open-vsx.org/extension/normahub/normahub-ai-gateway)) |
+| [`homebrew-tap`](https://github.com/normahub/homebrew-tap) | Official Homebrew formulae backed by `SHA256SUMS` verification | Active |
 
 ---
 
 <p align="center">
-  <a href="https://normahubcc.github.io/mcpsheriff/">Live MCP Audit Hub</a> ·
+  <a href="https://normahub.github.io/mcpsheriff/">Live MCP Audit Hub</a> ·
   <a href="../SECURITY.md">Security Policy</a> ·
   <a href="../CONTRIBUTING.md">Contributing</a> ·
-  <a href="https://github.com/normahubcc/normahubcc/blob/main/README.ru.md">Русская версия</a>
+  <a href="./README.ru.md">Русская версия</a>
 </p>
