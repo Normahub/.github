@@ -1,14 +1,14 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Личный кабинет Norma
+  - name: Norma Dashboard
     url: https://normahub.cc/dashboard
-    about: Выпуск API-ключей, баланс в ₽ и пополнение картами РФ / СБП
-  - name: Документация API
+    about: API keys, billing balance, and account settings
+  - name: API Documentation
     url: https://normahub.cc/docs
-    about: Спецификация эндпоинтов и примеры подключения OpenAI / Anthropic / Responses
-  - name: Каталог моделей
+    about: Endpoint specs and OpenAI / Anthropic / Responses SDK examples
+  - name: Model Catalog
     url: https://normahub.cc/models
-    about: Актуальный список 30+ моделей и тарифов
-  - name: Политика безопасности
+    about: Supported model identifiers and per-token pricing
+  - name: Security Policy
     url: https://github.com/normahubcc/.github/blob/main/SECURITY.md
-    about: Инструкция по конфиденциальному раскрытию уязвимостей (не в Issues)
+    about: Private vulnerability reporting instructions (do not open public issues)

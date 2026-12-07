@@ -1,27 +1,18 @@
-# Кодекс поведения сообщества (Code of Conduct)
+# Code of Conduct
 
-Мы придерживаемся принципов открытого и уважительного профессионального
-общения во всех репозиториях **Norma** (на основе Contributor Covenant
-`v2.1`).
+All participants across public Norma repositories agree to follow professional engineering standards based on Contributor Covenant `v2.1`.
 
-## Ожидаемое поведение
+## Expected Behavior
 
-- Уважительная техническая критика кода, архитектуры и документации без
-  перехода на личности.
-- Конструктивные баг-репорты с шагами воспроизведения и честным контекстом
-  окружения.
-- Бережное отношение к времени мейнтейнеров и участников сообщества.
+- Keep technical feedback specific to code, architecture, reproduction steps, and documentation.
+- Provide reproducible test environments without posting personal or sensitive credentials.
+- Respect maintainer review bandwidth with focused, scoped pull requests.
 
-## Недопустимое поведение
+## Unacceptable Behavior
 
-- Оскорбления, травля, дискриминация или публикация чужих приватных данных
-  (doxxing).
-- Спам-PR, накрутка активности и намеренная отправка вредоносного кода или
-  поддельных зависимостей.
+- Harassment, personal attacks, discrimination, or publishing private information (doxxing).
+- Automated spam pull requests, engagement manipulation, or submitting malicious dependencies/payloads.
 
-## Обратная связь и модерация
+## Enforcement Contacts
 
-О нарушениях сообщайте на адрес
-[manager@normahub.cc](mailto:manager@normahub.cc) (или
-[security@normahub.cc](mailto:security@normahub.cc) при вопросах
-безопасности). Каждое обращение рассматривается конфиденциально.
+Report violations privately to [manager@normahub.cc](mailto:manager@normahub.cc) or [security@normahub.cc](mailto:security@normahub.cc). Reports are handled confidentially.

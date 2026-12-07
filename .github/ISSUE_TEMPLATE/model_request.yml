@@ -1,22 +1,22 @@
-name: Запрос новой модели (Model Request)
-description: Предложить добавление новой LLM или мультимодальной модели в Norma API
+name: Model Request
+description: Request a new LLM or multimodal model in the Norma catalog
 title: "[MODEL]: "
 labels: ["model-request", "enhancement"]
 body:
   - type: markdown
     attributes:
-      value: Напишите, какую модель вы хотите видеть в едином каталоге `api.normahub.cc`.
+      value: Specify the model identifier, upstream provider, and required API endpoints.
   - type: input
     id: model_name
     attributes:
-      label: Название модели и провайдер
-      placeholder: например, deepseek-v4.1-flash-1017, qwen3.8-flash или новая модель
+      label: Model Identifier & Provider
+      placeholder: e.g., deepseek-v4.1-flash-1017 or upstream provider model slug
     validations:
       required: true
   - type: textarea
     id: use_case
     attributes:
-      label: Сценарий использования и нужные протоколы
-      description: Для каких задач нужна модель (`chat/completions`, `responses`, `messages`, `tools`)?
+      label: Intended Use Case & Protocols
+      description: Which endpoints or capabilities are needed (`chat/completions`, `responses`, `messages`, `tools`)?
     validations:
       required: true

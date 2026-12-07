@@ -1,17 +1,17 @@
 # Pull Request
 
-## Описание изменений
+## Summary
 
-Кратко опишите суть изменения и затронутые файлы.
+Briefly describe the change and affected modules.
 
-## Связанные задачи
+## Related Issues
 
 Fixes #
 
-## Чеклист проверки
+## Verification Checklist
 
-- [ ] Локальные тесты пройдены (`pytest`, `pnpm test`, `npm test` или `unittest`)
-- [ ] Линтеры и статанализ чистые (`ruff`, `biome`, `shellcheck`, `markdownlint`)
-- [ ] Изменены исходники (`src/`), а сгенерированные артефакты пересобраны
-- [ ] Документация, `README` и визуальные ассеты (Dark + Light) актуальны
-- [ ] Нет API-ключей, токенов, `.env` и внутренних отладочных флагов
+- [ ] Local tests pass (`pytest`, `npm test`, `node tests/...`, or `unittest`)
+- [ ] Linters and typechecks are clean (`ruff`, `mypy`, `biome`, `shellcheck`, `markdownlint`)
+- [ ] Edits live in source files (`src/`) and generated artifacts are rebuilt cleanly
+- [ ] Docs, `README` files, and dark/light visual assets stay in sync
+- [ ] No API keys, tokens, `.env` values, internal host paths, or debug flags included

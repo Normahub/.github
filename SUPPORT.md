@@ -1,27 +1,25 @@
-# Поддержка (Support)
+# Support
 
-Чтобы быстро решить вопрос, выберите подходящий канал:
+Report bugs and feature requests in the target repository issue tracker, or contact maintainers directly for billing and private security reports.
 
-## Документация и тарифы API
+## Issue Trackers
 
-- **Документация и эндпоинты:** [normahub.cc/docs](https://normahub.cc/docs)
-- **Каталог и цены моделей:** [normahub.cc/models](https://normahub.cc/models)
-- **Личный кабинет и API-ключи:** [normahub.cc/dashboard](https://normahub.cc/dashboard)
+| Repository | Issues |
+| --- | --- |
+| `mcpsheriff` | [normahubcc/mcpsheriff/issues](https://github.com/normahubcc/mcpsheriff/issues) |
+| `1c-bsl-ai-copilot` | [normahubcc/1c-bsl-ai-copilot/issues](https://github.com/normahubcc/1c-bsl-ai-copilot/issues) |
+| `mcp-server-normahub` | [normahubcc/mcp-server-normahub/issues](https://github.com/normahubcc/mcp-server-normahub/issues) |
+| `normahub-vscode-extension` | [normahubcc/normahub-vscode-extension/issues](https://github.com/normahubcc/normahub-vscode-extension/issues) |
+| `install_scripts` | [normahubcc/install_scripts/issues](https://github.com/normahubcc/install_scripts/issues) |
+| `code-review-action` | [normahubcc/code-review-action/issues](https://github.com/normahubcc/code-review-action/issues) |
+| `homebrew-tap` | [normahubcc/homebrew-tap/issues](https://github.com/normahubcc/homebrew-tap/issues) |
 
-## Ошибки и предложения по инструментам Open Source
+## API, Billing, and Security Contacts
 
-Создавайте Issue непосредственно в нужном репозитории:
-
-- Установщики IDE: [install_scripts/issues](https://github.com/normahubcc/install_scripts/issues)
-- Расширение VS Code / Cursor: [normahub-vscode-extension/issues](https://github.com/normahubcc/normahub-vscode-extension/issues)
-- Официальный MCP-сервер: [mcp-server-normahub/issues](https://github.com/normahubcc/mcp-server-normahub/issues)
-- Аудит безопасности MCP: [mcpsheriff/issues](https://github.com/normahubcc/mcpsheriff/issues)
-- 1С BSL AI Copilot: [1c-bsl-ai-copilot/issues](https://github.com/normahubcc/1c-bsl-ai-copilot/issues)
-- AI Code Review Action: [code-review-action/issues](https://github.com/normahubcc/code-review-action/issues)
-
-## Биллинг, доступы и уязвимости
-
-- **Аккаунт, оплата в ₽/СБП, общие вопросы:**
-  [manager@normahub.cc](mailto:manager@normahub.cc)
-- **Уязвимости безопасности (не публиковать в Issues):**
-  [security@normahub.cc](mailto:security@normahub.cc)
+| Topic | Channel |
+| --- | --- |
+| API documentation and endpoints | [normahub.cc/docs](https://normahub.cc/docs) |
+| Model catalog and pricing | [normahub.cc/models](https://normahub.cc/models) |
+| Dashboard and API keys | [normahub.cc/dashboard](https://normahub.cc/dashboard) |
+| Account, billing, and general inquiries | [manager@normahub.cc](mailto:manager@normahub.cc) |
+| Security vulnerabilities (private disclosure only) | [security@normahub.cc](mailto:security@normahub.cc) ([SECURITY.md](./SECURITY.md)) |

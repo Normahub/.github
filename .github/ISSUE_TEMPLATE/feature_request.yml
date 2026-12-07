@@ -1,31 +1,32 @@
-name: Запрос улучшения (Feature Request)
-description: Идея новой функции или доработки в инструментах Norma
+name: Feature Request
+description: Propose a new rule, tool, or improvement in a Norma repository
 title: "[FEAT]: "
 labels: ["enhancement"]
 body:
   - type: dropdown
     id: component
     attributes:
-      label: Проект / Компонент
+      label: Repository / Component
       options:
-        - install_scripts
-        - normahub-vscode-extension
-        - mcp-server-normahub
         - mcpsheriff
         - 1c-bsl-ai-copilot
+        - mcp-server-normahub
+        - normahub-vscode-extension
+        - install_scripts
         - code-review-action
-        - awesome-mcp-servers
+        - homebrew-tap
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
-      label: Какую инженерную задачу решает предложение?
+      label: Engineering Problem
+      description: What workflow gap, security check, or bug class does this address?
     validations:
       required: true
   - type: textarea
     id: solution
     attributes:
-      label: Предлагаемое решение и критерий готовности
+      label: Proposed Design & Acceptance Criteria
     validations:
       required: true

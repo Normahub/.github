@@ -1,40 +1,32 @@
-# Политика безопасности (Security Policy)
+# Security Policy
 
-## Поддерживаемые проекты и версии
+## Supported Projects and Branches
 
-Мы выпускаем обновления безопасности для всех активных публичных инструментов
-экосистемы **Norma**:
+Security patches ship for all active public Norma repositories:
 
-| Проект | Актуальная ветка |
+| Repository | Supported Branch / Track |
 | --- | --- |
-| [`install_scripts`](https://github.com/normahubcc/install_scripts) | `v1.x` (`master`) |
-| [`normahub-vscode-extension`](https://github.com/normahubcc/normahub-vscode-extension) | `v2.x` (`main`) |
+| [`mcpsheriff`](https://github.com/normahubcc/mcpsheriff) | `v2.x` (`main`) |
+| [`1c-bsl-ai-copilot`](https://github.com/normahubcc/1c-bsl-ai-copilot) | `v2.x` (`main`) |
 | [`mcp-server-normahub`](https://github.com/normahubcc/mcp-server-normahub) | `v1.x` (`main`) |
-| [`mcpsheriff`](https://github.com/normahubcc/mcpsheriff) | `v1.x` (`main`) |
-| [`code-review-action`](https://github.com/normahubcc/code-review-action) | `v1` (`v1.x.x`) |
-| [`1c-bsl-ai-copilot`](https://github.com/normahubcc/1c-bsl-ai-copilot) | `v1.1.x` (pre-release) |
+| [`normahub-vscode-extension`](https://github.com/normahubcc/normahub-vscode-extension) | `v2.x` (`main`) |
+| [`install_scripts`](https://github.com/normahubcc/install_scripts) | `v1.x` (`master`) |
+| [`code-review-action`](https://github.com/normahubcc/code-review-action) | `v1` (`main`) |
 
-## Сообщение об уязвимости
+## Reporting a Vulnerability
 
-Если вы обнаружили потенциальную уязвимость в инструментах, MCP-серверах,
-расширениях IDE или API-шлюзе **Norma**:
+If you identify a vulnerability in a CLI tool, MCP server, IDE extension, CI action, or API integration:
 
-1. **Не публикуйте** детали уязвимости в публичных GitHub Issues или PR.
-2. Отправьте отчёт на адрес
-   [security@normahub.cc](mailto:security@normahub.cc) (резервный адрес:
-   [manager@normahub.cc](mailto:manager@normahub.cc)).
-3. Укажите по возможности:
-   - затронутый репозиторий, версию или SHA коммита;
-   - шаги воспроизведения или минимальный PoC;
-   - оценку влияния (SSRF, утечка секрета, XSS в Webview, DNS rebinding и т.д.).
+1. **Do not disclose** exploit details in public GitHub issues or pull requests.
+2. Email [security@normahub.cc](mailto:security@normahub.cc) (fallback: [manager@normahub.cc](mailto:manager@normahub.cc)).
+3. Include where possible:
+   - affected repository, release version, or commit SHA;
+   - minimal reproduction steps or proof-of-concept;
+   - expected impact scope (SSRF, secret leak, webview XSS, DNS rebinding, path traversal).
 
-Мы подтверждаем получение отчёта в течение **24 часов**, согласовываем сроки
-патча и уведомляем автора отчёта до публикации исправления.
+Reports are acknowledged within **24 hours**, patched on a coordinated timeline, and verified with the reporter before public advisory release.
 
-## Базовая гигиена для контрибьюторов
+## Contributor Hygiene
 
-- Ключи `NORMAHUB_API_KEY` хранятся только в OS `SecretStorage` или файлах с
-  правами `0600` (`umask 077`), никогда в открытом тексте настроек, логах или
-  аргументах `argv` (`ps`).
-- Локальные HTTP/MCP серверы по умолчанию слушают только `127.0.0.1` и
-  проверяют заголовки `Host`/`Origin` с `timingSafeEqual` авторизацией.
+- Store credentials (`NORMAHUB_API_KEY`, provider tokens) only in OS `SecretStorage` or `0600` (`umask 077`) files; never place them in plaintext config, logs, or CLI `argv` flags visible in `ps`.
+- Bind local HTTP/MCP servers to `127.0.0.1` by default and enforce `Host`/`Origin` validation with `timingSafeEqual` token comparison.

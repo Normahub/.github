@@ -1,47 +1,47 @@
 name: Bug Report
-description: Сообщить об ошибке или сбое в работе инструмента Norma
+description: Report a bug or regression in a Norma open-source repository
 title: "[BUG]: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: Спасибо, что сообщаете о проблеме. Проверьте, что в логах нет вашего API-ключа (`NORMAHUB_API_KEY`).
+      value: Confirm that logs and config snippets contain no API keys (`NORMAHUB_API_KEY`) or credentials before submitting.
   - type: dropdown
     id: component
     attributes:
-      label: Проект / Компонент
+      label: Repository / Component
       options:
-        - install_scripts
-        - normahub-vscode-extension
-        - mcp-server-normahub
         - mcpsheriff
         - 1c-bsl-ai-copilot
+        - mcp-server-normahub
+        - normahub-vscode-extension
+        - install_scripts
         - code-review-action
-        - awesome-mcp-servers
+        - homebrew-tap
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: Версия и окружение
-      description: Например, @normahub/mcp-server@1.0.0, mcpsheriff 1.0.0, VS Code 1.98 / Linux
+      label: Version & Environment
+      description: For example, mcpsheriff 2.0.3, 1c-copilot 2.0.0, @normahub/mcp-server, OS/Python/Node version
     validations:
       required: true
   - type: textarea
     id: description
     attributes:
-      label: Описание проблемы
-      description: Что пошло не так и какое поведение ожидалось?
+      label: Bug Description
+      description: Expected vs. actual behavior
     validations:
       required: true
   - type: textarea
     id: reproduction
     attributes:
-      label: Шаги для воспроизведения
-      description: Как стабильно воспроизвести ошибку?
+      label: Reproduction Steps
+      description: Minimal commands or fixture inputs to reproduce reliably
   - type: textarea
     id: logs
     attributes:
-      label: Вывод терминала / логи (без секретов)
-      description: Вставьте вывод команды или трассировку (удалите ключи и токены)
+      label: Terminal Output / Logs (Redacted)
+      description: Paste sanitized error output or tracebacks (strip tokens and keys)
       render: shell
