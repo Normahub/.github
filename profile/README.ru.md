@@ -14,10 +14,10 @@
   <a href="https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor"><img src="https://img.shields.io/badge/GitHub%20Marketplace-mcpsheriff%20v2-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="mcpsheriff on GitHub Marketplace" /></a>
   <a href="https://normahub.github.io/mcpsheriff/"><img src="https://img.shields.io/badge/Live_Audit_Hub-117_Servers-0F172A?style=flat-square" alt="Live 117-Server Audit Hub" /></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=normahub.1c-copilot"><img src="https://vsmarketplacebadges.dev/version-short/normahub.1c-copilot.svg" alt="1C Copilot VS Marketplace" /></a>
-  <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=flat-square" alt="MIT License" /></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT%20%26%20Apache--2.0-64748B?style=flat-square" alt="Лицензии MIT и Apache-2.0" /></a>
 </p>
 
-Команда Norma развивает открытые инструменты с фокусом на локальную проверку, статический анализ без облачных вызовов и безопасное хранение ключей под лицензией MIT. Все основные репозитории включают тесты и автоматические проверки в CI.
+Команда Norma развивает открытые инструменты с фокусом на локальную проверку, статический анализ без облачных вызовов и безопасное хранение ключей под открытыми лицензиями MIT и Apache-2.0. Все основные репозитории включают тесты и автоматические проверки в CI.
 
 ## Быстрый старт: аудит MCP и скиллов (`mcpsheriff`)
 
