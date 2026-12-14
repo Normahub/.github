@@ -29,10 +29,15 @@ uvx mcpsheriff scan --compliance owasp-mcp
 
 Пакеты публикуются на [PyPI](https://pypi.org/project/mcpsheriff/), через `brew install normahub/tap/mcpsheriff`, образ `ghcr.io/normahub/mcpsheriff:2.0.5` и в [GitHub Marketplace](https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor). Результаты проверки 117 публичных MCP-серверов доступны на [normahub.github.io/mcpsheriff](https://normahub.github.io/mcpsheriff/).
 
+## Новый релиз: Dictator Liberated (`v1.0.0`)
+
+Кроссплатформенный clean-room десктопный ИИ-помощник для Windows и Linux (`Rust`, `Tauri v2`, `React 19`, `Apache-2.0`) с изолированной Debian-ВМ на QEMU (`KVM` / `WHPX` / `TCG`), нулевыми секретами внутри гостя (`HostHttpProxy`), живым VNC-окном сбоку от чата, офлайн-голосом `faster-whisper`, мостом в Telegram и честным BYOM (`Ollama`, `LM Studio`, свой ключ или OAuth NormaHub): [`Normahub/dictator-liberated`](https://github.com/Normahub/dictator-liberated).
+
 ## Публичные репозитории
 
 | Репозиторий | Назначение | Статус |
 | :--- | :--- | :--- |
+| [`dictator-liberated`](https://github.com/Normahub/dictator-liberated) | Десктопный clean-room ИИ-помощник с изолированной QEMU-ВМ, живым VNC в чате, офлайн-диктовкой (`faster-whisper`), Host MCP и Telegram-мостом (`Rust` / `Tauri v2`) | Активен (`v1.0.0`, [Релизы](https://github.com/Normahub/dictator-liberated/releases)) |
 | [`mcpsheriff`](https://github.com/normahub/mcpsheriff) | Zero-LLM сканер безопасности MCP-серверов, IDE-конфигов, скиллов, хуков и OAuth 2.1 RFC 9728 (40 правил) | Активен (`v2.0.5`, [Marketplace](https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor)) |
 | [`1c-bsl-ai-copilot`](https://github.com/normahub/1c-bsl-ai-copilot) | AI-ассистент для 1С:Предприятие 8 (`BSL`, `EDT`, OneScript) и 18 локальных MCP-инструментов (`ИТС`, `СКД`, `CFE`, `YAxUnit`, `ТЖ`, `DLP`) | Активен (`v2.0.0`, [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=normahub.1c-copilot)) |
 | [`mcp-server-normahub`](https://github.com/normahub/mcp-server-normahub) | MCP-сервер спецификации `2025-11` для stdio и Streamable HTTP (`@normahub/mcp-server`) | Активен (`v1.0.0`, `npm` / `GHCR`) |

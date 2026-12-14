@@ -71,10 +71,15 @@ uvx mcpsheriff scan --compliance owasp-mcp
 
 All official distribution artifacts publish with cryptographic checksums or provenance across [PyPI](https://pypi.org/project/mcpsheriff/), `brew install normahub/tap/mcpsheriff`, `ghcr.io/normahub/mcpsheriff:2.0.5`, [GitHub Marketplace](https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor), and the [Interactive 117-Server Conformance Hub](https://normahub.github.io/mcpsheriff/).
 
+## Highlight: Dictator Liberated (`v1.0.0`)
+
+Cross-platform clean-room desktop AI assistant and isolated Debian QEMU VM (`KVM` / `WHPX` / `TCG`) for Linux and Windows (`Rust`, `Tauri v2`, `React 19`, `Apache-2.0`), with zero-secret `HostHttpProxy`, live in-chat RFB 3.8 VNC split-pane, offline `faster-whisper` voice input, Telegram bridge, and `BYOM`. Try UI mocks in 30 seconds (`pnpm dev:mock`) or grab installers in [`Normahub/dictator-liberated`](https://github.com/Normahub/dictator-liberated).
+
 ## Public Repositories
 
 | Repository | Purpose | Status |
 | :--- | :--- | :--- |
+| [`dictator-liberated`](https://github.com/Normahub/dictator-liberated) | Cross-platform clean-room AI desktop assistant in an isolated QEMU VM (`KVM`/`WHPX`), live VNC split-pane, offline `faster-whisper`, Host MCP & Telegram bridge (`Rust` / `Tauri v2`) | Active (`v1.0.0`, [Releases](https://github.com/Normahub/dictator-liberated/releases)) |
 | [`mcpsheriff`](https://github.com/normahub/mcpsheriff) | Zero-LLM offline security auditor for MCP servers, AI skills, IDE configs, hooks, and OAuth 2.1 RFC 9728 (40 rules) | Active (`v2.0.5`, [Marketplace](https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor)) |
 | [`1c-bsl-ai-copilot`](https://github.com/normahub/1c-bsl-ai-copilot) | 1C:Enterprise 8 (`BSL`, `EDT`, OneScript) AI Copilot and 18 offline MCP tools (`ITS`, `SKD`, `CFE`, `YAxUnit`, `TechLog`, `DLP`) | Active (`v2.0.0`, [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=normahub.1c-copilot)) |
 | [`mcp-server-normahub`](https://github.com/normahub/mcp-server-normahub) | MCP (`2025-11`) server over stdio and Streamable HTTP (`@normahub/mcp-server`) | Active (`v1.0.0`, `npm` / `GHCR`) |
