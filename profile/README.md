@@ -25,6 +25,14 @@ Norma builds deterministic security scanners, Model Context Protocol servers, do
 <table>
   <tr>
     <td width="50%">
+      <a href="https://github.com/Normahub/dictator-liberated">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/card-dictator-en-dark.png" />
+          <img src="../docs/assets/card-dictator-en-light.png" alt="dictator-liberated: Clean-room desktop AI agent in an isolated QEMU VM for Windows &amp; Linux with live VNC and offline Whisper" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
       <a href="https://github.com/normahub/mcpsheriff">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/card-sheriff-en-dark.png" />
@@ -32,6 +40,8 @@ Norma builds deterministic security scanners, Model Context Protocol servers, do
         </picture>
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/normahub/1c-bsl-ai-copilot">
         <picture>
@@ -40,8 +50,6 @@ Norma builds deterministic security scanners, Model Context Protocol servers, do
         </picture>
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <a href="https://github.com/normahub/mcp-server-normahub">
         <picture>
@@ -50,11 +58,21 @@ Norma builds deterministic security scanners, Model Context Protocol servers, do
         </picture>
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/normahub/install_scripts">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/card-install-en-dark.png" />
           <img src="../docs/assets/card-install-en-light.png" alt="install_scripts: Zero-dependency installers and 0600 permission doctor for 7 AI CLIs" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/normahub/normahub-vscode-extension">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/card-vscode-en-dark.png" />
+          <img src="../docs/assets/card-vscode-en-light.png" alt="normahub-vscode-extension: Native VS Code &amp; Cursor Language Model Provider (BYOK) with OS SecretStorage" width="100%" />
         </picture>
       </a>
     </td>
