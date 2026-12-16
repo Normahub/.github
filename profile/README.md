@@ -61,19 +61,27 @@ Norma builds deterministic security scanners, Model Context Protocol servers, do
   </tr>
 </table>
 
-## Quick Start: Offline MCP and Skills Audit (`mcpsheriff`)
+## Quick Start: Dictator Liberated (`v1.0.0`)
 
-You can inspect local IDE MCP configs (`.mcp.json`, `claude_desktop_config.json`, `.cursor/mcp.json`), AI skills (`SKILL.md`, `.cursor/rules`), and lifecycle hooks (`.claude/settings.json`) locally with zero LLM calls and no code execution:
+Clean-room desktop AI assistant for **Windows** and **Linux** (`Rust`, `Tauri v2`, `React 19`, `Apache-2.0`) running inside an isolated Debian QEMU VM (`KVM` / `WHPX` / `TCG`) with a zero-secret host proxy, live in-chat RFB 3.8 VNC split-pane, 100% offline `faster-whisper` dictation, Telegram bridge, and `BYOM` (`Ollama`, `LM Studio`, or any OpenAI-compatible API).
+
+| Platform | Package / Format | Direct Download |
+| :--- | :--- | :--- |
+| **Windows 10/11 (`x64`)** | NSIS Setup (recommended) · MSI | [Download `Dictator_1.0.0_x64-setup.exe`](https://github.com/Normahub/dictator-liberated/releases/download/v1.0.0/Dictator_1.0.0_x64-setup.exe) · [`MSI`](https://github.com/Normahub/dictator-liberated/releases/download/v1.0.0/Dictator_1.0.0_x64_en-US.msi) |
+| **Ubuntu / Debian (`x86_64`)** | `.deb` package | [Download `Dictator_1.0.0_amd64.deb`](https://github.com/Normahub/dictator-liberated/releases/download/v1.0.0/Dictator_1.0.0_amd64.deb) |
+| **Fedora / RHEL (`x86_64`)** | `.rpm` package | [Download `.rpm`](https://github.com/Normahub/dictator-liberated/releases/download/v1.0.0/dictator-liberated-desktop-1.0.0-1.fc41.x86_64.rpm) |
+| **Checksums &amp; Repo** | Integrity · Source | [`SHA256SUMS`](https://github.com/Normahub/dictator-liberated/releases/download/v1.0.0/SHA256SUMS) · [`Normahub/dictator-liberated`](https://github.com/Normahub/dictator-liberated) |
 
 ```bash
-uvx mcpsheriff scan --compliance owasp-mcp
+# Verify checksum and install on Ubuntu / Debian
+sha256sum -c SHA256SUMS --ignore-missing
+sudo apt install ./Dictator_1.0.0_amd64.deb
+
+# Or preview UI mocks locally in 30 seconds:
+# git clone https://github.com/Normahub/dictator-liberated.git && cd dictator-liberated && pnpm install && pnpm dev:mock
 ```
 
-All official distribution artifacts publish with cryptographic checksums or provenance across [PyPI](https://pypi.org/project/mcpsheriff/), `brew install normahub/tap/mcpsheriff`, `ghcr.io/normahub/mcpsheriff:2.0.5`, [GitHub Marketplace](https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor), and the [Interactive 117-Server Conformance Hub](https://normahub.github.io/mcpsheriff/).
-
-## Highlight: Dictator Liberated (`v1.0.0`)
-
-Cross-platform clean-room desktop AI assistant and isolated Debian QEMU VM (`KVM` / `WHPX` / `TCG`) for Linux and Windows (`Rust`, `Tauri v2`, `React 19`, `Apache-2.0`), with zero-secret `HostHttpProxy`, live in-chat RFB 3.8 VNC split-pane, offline `faster-whisper` voice input, Telegram bridge, and `BYOM`. Try UI mocks in 30 seconds (`pnpm dev:mock`) or grab installers in [`Normahub/dictator-liberated`](https://github.com/Normahub/dictator-liberated).
+Share first-run boot reports in [GitHub Discussions #6](https://github.com/Normahub/dictator-liberated/discussions/6) or follow release updates in [`@nhubcc`](https://t.me/nhubcc).
 
 ## Public Repositories
 

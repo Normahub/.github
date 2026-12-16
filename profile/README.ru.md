@@ -19,19 +19,27 @@
 
 Команда Norma развивает открытые инструменты с фокусом на локальную проверку, статический анализ без облачных вызовов и безопасное хранение ключей под открытыми лицензиями MIT и Apache-2.0. Все основные репозитории включают тесты и автоматические проверки в CI.
 
-## Быстрый старт: аудит MCP и скиллов (`mcpsheriff`)
+## Быстрый старт: Dictator Liberated (`v1.0.0`)
 
-Проверить локальные конфиги MCP (`.mcp.json`, `claude_desktop_config.json`, `.cursor/mcp.json`), файлы скиллов (`SKILL.md`, `.cursor/rules`) и хуки (`.claude/settings.json`) можно одной локальной командой без обращений к LLM:
+Кроссплатформенный clean-room десктопный ИИ-помощник для **Windows** и **Linux** (`Rust`, `Tauri v2`, `React 19`, `Apache-2.0`) в изолированной Debian-ВМ на QEMU (`KVM` / `WHPX` / `TCG`): нулевые секреты внутри гостя (`HostHttpProxy`), живой VNC-экран в чате, 100% офлайн-диктовка (`faster-whisper`), мост Telegram и `BYOM` (`Ollama`, `LM Studio` или любой OpenAI-совместимый API).
+
+| Платформа | Формат пакета | Прямая ссылка |
+| :--- | :--- | :--- |
+| **Windows 10/11 (`x64`)** | Установщик NSIS (рекомендуется) · MSI | [Скачать `Dictator_1.0.0_x64-setup.exe`](https://github.com/Normahub/dictator-liberated/releases/download/v1.0.0/Dictator_1.0.0_x64-setup.exe) · [`MSI`](https://github.com/Normahub/dictator-liberated/releases/download/v1.0.0/Dictator_1.0.0_x64_en-US.msi) |
+| **Ubuntu / Debian (`x86_64`)** | Пакет `.deb` | [Скачать `Dictator_1.0.0_amd64.deb`](https://github.com/Normahub/dictator-liberated/releases/download/v1.0.0/Dictator_1.0.0_amd64.deb) |
+| **Fedora / RHEL (`x86_64`)** | Пакет `.rpm` | [Скачать `.rpm`](https://github.com/Normahub/dictator-liberated/releases/download/v1.0.0/dictator-liberated-desktop-1.0.0-1.fc41.x86_64.rpm) |
+| **Проверка и репозиторий** | Контрольные суммы · Исходники | [`SHA256SUMS`](https://github.com/Normahub/dictator-liberated/releases/download/v1.0.0/SHA256SUMS) · [`Normahub/dictator-liberated`](https://github.com/Normahub/dictator-liberated) |
 
 ```bash
-uvx mcpsheriff scan --compliance owasp-mcp
+# Проверка контрольной суммы и установка на Ubuntu / Debian
+sha256sum -c SHA256SUMS --ignore-missing
+sudo apt install ./Dictator_1.0.0_amd64.deb
+
+# Или предпросмотр UI без запуска ВМ за 30 секунд:
+# git clone https://github.com/Normahub/dictator-liberated.git && cd dictator-liberated && pnpm install && pnpm dev:mock
 ```
 
-Пакеты публикуются на [PyPI](https://pypi.org/project/mcpsheriff/), через `brew install normahub/tap/mcpsheriff`, образ `ghcr.io/normahub/mcpsheriff:2.0.5` и в [GitHub Marketplace](https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor). Результаты проверки 117 публичных MCP-серверов доступны на [normahub.github.io/mcpsheriff](https://normahub.github.io/mcpsheriff/).
-
-## Новый релиз: Dictator Liberated (`v1.0.0`)
-
-Кроссплатформенный clean-room десктопный ИИ-помощник для Windows и Linux (`Rust`, `Tauri v2`, `React 19`, `Apache-2.0`) с изолированной Debian-ВМ на QEMU (`KVM` / `WHPX` / `TCG`), нулевыми секретами внутри гостя (`HostHttpProxy`), живым VNC-окном сбоку от чата, офлайн-голосом `faster-whisper`, мостом в Telegram и честным BYOM (`Ollama`, `LM Studio`, свой ключ или OAuth NormaHub): [`Normahub/dictator-liberated`](https://github.com/Normahub/dictator-liberated).
+Отчёты о первом запуске принимаем в [GitHub Discussions #6](https://github.com/Normahub/dictator-liberated/discussions/6), обновления выходят в [`@nhubcc`](https://t.me/nhubcc).
 
 ## Публичные репозитории
 
